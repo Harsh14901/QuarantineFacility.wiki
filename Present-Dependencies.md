@@ -1,1 +1,1 @@
-* `pip3 install django-phone-field`
+* `pip3 install django-phone-field djangorestframework`
