@@ -1,5 +1,3 @@
-## TO CREATE
-
 # To create
 
 1. Search/Filter functionality
@@ -23,7 +21,7 @@
 4. Algo to allocate users to quarantine facilities
 	- Sorting algo
 		Takes a set of people and sorts them on the following criteria. Sorts them based on the listed preferences sequentially and sorts the remaining on the next preferences
-		- Pref 0: Group type (filter families first)
+		- Pref 0: Group type (filter families first) {group memers of a family together}
 		- Pref 1: Risk Level
 		- Pref 2: VIP
 		- Pref 3: Age (lower the age greater the preference)
@@ -31,6 +29,6 @@ At this step the data is completely sorted
 	- Case1: When users exceed capacity
 	
 	- Case 2 : When users are sufficient - allocation to quarantine facilities
-		- Step 1 : Filter families and adults --> (Family treat as a single person,Adults treat all as different people) .... at this step the identity of a group is lost. ****Now we deal with only people***. Note: For a person belonging to the family, the family identity is included in the group field of the person.*
+		- Step 1 : Filter families and adults --> (Expand all groups) .... at this step the identity of a group is lost. ***Now we deal only with people***. Note: For a person belonging to the family, the family identity is included in the group field of the person.*
 		- Step 2: Sort these people based on the sorting algo
 		- 
