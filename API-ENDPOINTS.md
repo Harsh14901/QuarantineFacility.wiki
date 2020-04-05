@@ -1,3 +1,4 @@
+
 # To create
 
 1. Search/Filter functionality
@@ -21,10 +22,17 @@
 4. Algo to allocate users to quarantine facilities
 	- **Sorting algo**
 		Takes a set of people and sorts them on the following criteria. Sorts them based on the listed preferences sequentially and sorts the remaining on the next preferences
-		- Pref 0: Group type (filter families first) {group memers of a family together}
+		- Pref 0: Group type (filter families first) {group members of a family together}
 		- Pref 1: Risk Level
 		- Pref 2: VIP
 		- Pref 3: Age (lower the age greater the preference)
+
+		**Alternate**
+		- allocate families that have one or more high risk members
+		- allocate people with high risk
+		- other families
+		- adults left
+		
 At this step the data is completely sorted
 	- **Check Allocation possible**
 		- If Family then check vacancy for **all** members is available or not
