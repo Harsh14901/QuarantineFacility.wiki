@@ -1,3 +1,4 @@
+
 ## Access Groups within the database
 
 ### URL : 
@@ -60,3 +61,19 @@ pk is the primary key of the user
 ### Response
 - 200 - OK {Returns GET response of the changed user}
 - 400 - Bad Request {Could not allocate}
+
+<br><br><br>
+## Search API
+### Patients
+URL -   [http://127.0.0.1:8000/person/search/]
+method : GET
+Fields : &emsp;address, name\
+&emsp; either or both of which will return a json string containing list of matching patients
+
+### Facilities
+URL -  [http://127.0.0.1:8000/facility/search/]
+method : GET
+Fields : &emsp;location,  name, capacity_ub, capacity_lb, occupancy_ub, occupancy_lb, uid\
+&emsp; some or all of which will return a json string containing list of matching patients
+
+		
