@@ -1,11 +1,11 @@
  1. Access accomodation details of a person
 	URL : [http://127.0.0.1:8000/person-accomodation/<pk\>/](http://127.0.0.1:8000/person-accomodation/<pk\>/)
-**Methods**
+### Methods
 	 - GET
 	 - PATCH {admin access required}
-	**Data Format**
+### Data Format
 		[room_pk=],[ward_pk=],[facility_pk=]
 		Specify only one
-	**Response**
+### Response
 		- 200 - OK
 		- 400 - Bad Request {Could not allocate}
