@@ -23,7 +23,31 @@ Note:
 	-	 **Luxuries** is a luxuries json array
 	-	 **group** is group id
 - POST: *ADMIN access required*, Required_fields = name,age,contact_num,group,email,risk
+## Facilities
 
+- [http://127.0.0.1:8000/facilities/](http://127.0.0.1:8000/facilities/)
+- [http://127.0.0.1:8000/facilities/<pk\>/](http://127.0.0.1:8000/facilities/)
+
+### Methods
+- GET -- Use this to get a list of fields
+- POST [create]
+- PUT [update all fields]
+- PATCH [partial update]
+- DELETE
+
+## Wards
+
+- [http://127.0.0.1:8000/wards/](http://127.0.0.1:8000/wards/)
+- [http://127.0.0.1:8000/wards/<pk\>/](http://127.0.0.1:8000/wards/)
+
+## Rooms
+- [http://127.0.0.1:8000/rooms/](http://127.0.0.1:8000/rooms/)
+- [http://127.0.0.1:8000/rooms/<pk\>/](http://127.0.0.1:8000/rooms/)
+
+## Luxuries
+
+- [http://127.0.0.1:8000/luxuries/](http://127.0.0.1:8000/luxuries/)
+- [http://127.0.0.1:8000/luxuries/<pk\>/](http://127.0.0.1:8000/luxuries/)
 ## Access accomodation details of a person
 URL : [http://127.0.0.1:8000/person-accomodation/<pk\>/](http://127.0.0.1:8000/person-accomodation/)
 pk is the primary key of the user	
