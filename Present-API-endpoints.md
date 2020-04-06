@@ -1,5 +1,5 @@
  1. Access accomodation details of a person
-	URL : [[http://127.0.0.1:8000/person-accomodation/<pk\>/](http://127.0.0.1:8000/wards/)](http://127.0.0.1:8000/person-accomodation/%3Cpk%3E/)
+	URL : [http://127.0.0.1:8000/person-accomodation/<pk\>/](http://127.0.0.1:8000/person-accomodation/<pk\>/)
 **Methods**
 	 - GET
 	 - PATCH {admin access required}
