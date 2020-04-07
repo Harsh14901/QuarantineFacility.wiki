@@ -1,4 +1,5 @@
 
+
 ## Access Groups within the database
 
 ### URL : 
@@ -16,13 +17,14 @@
 - [http://127.0.0.1:8000/people/<pk\>/](http://127.0.0.1:8000/people/) [for a person with id = pk]
 
 ### Methods
-- GET : Displays fields "id", "name", "age", "contact_num", "email", "risk", "vip", "luxuries", "group".
+- GET : Displays fields "id", "name", "age", "contact_num", "email", "risk", "vip", "luxuries", "group", "checkup_records".
 Note: 
 	-	**risk = "high" | "low"**
 	-	**VIP** is boolean
 	-	 **contact_num** is like "1112223330, press 91" **"*{num}, press {ext}*"**
 	-	 **Luxuries** is a luxuries json array
 	-	 **group** is group id
+	-	**checkup_records** is an array
 - POST: *ADMIN access required*, Required_fields = name,age,contact_num,group,email,risk
 ## Facilities
 
@@ -49,6 +51,9 @@ Note:
 
 - [http://127.0.0.1:8000/luxuries/](http://127.0.0.1:8000/luxuries/)
 - [http://127.0.0.1:8000/luxuries/<pk\>/](http://127.0.0.1:8000/luxuries/)
+## Medicines
+- [http://127.0.0.1:8000/medicines/](http://127.0.0.1:8000/medicines/)
+- [http://127.0.0.1:8000/medicines/<pk\>](http://127.0.0.1:8000/medicines/)
 ## Access accomodation details of a person
 URL : [http://127.0.0.1:8000/person-accomodation/<pk\>/](http://127.0.0.1:8000/person-accomodation/)
 pk is the primary key of the user	
@@ -62,7 +67,6 @@ pk is the primary key of the user
 - 200 - OK {Returns GET response of the changed user}
 - 400 - Bad Request {Could not allocate}
 
-<br><br><br>
 ## Search API
 ### Patients
 URL -   [http://127.0.0.1:8000/person/search/]
@@ -76,4 +80,9 @@ method : GET
 Fields : &emsp;location,  name, capacity_ub, capacity_lb, occupancy_ub, occupancy_lb, uid\
 &emsp; some or all of which will return a json string containing list of matching patients
 
-		
+## Checkup Records
+
+- [http://127.0.0.1:8000/checkup-records/](http://127.0.0.1:8000/checkup-records/)
+- [http://127.0.0.1:8000/checkup-records/<pk\>](http://127.0.0.1:8000/checkup-records/)
+	Note: **pk** is the primary key of the *record* and not *person*.
+	The checkup records of a person are included in the JSON object of the person
