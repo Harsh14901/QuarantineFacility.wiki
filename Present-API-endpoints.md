@@ -1,4 +1,17 @@
 
+## POST groups data to the backend for allocation
+
+### URL:
+- [http://127.0.0.1:8000/allocate/](http://127.0.0.1:8000/allocate/)
+
+### Method: 
+POST only {*ADMIN* access required} in JSON format.
+
+### Response
+
+You will recieve full JSON list of groups and the people therein.
+If the "room" field of a person in the JSON data is "null", it means it was not possible to allocate room to the person. Otherwise it will have the room_id of the allocated room.
+
 
 ## Access Groups within the database
 
