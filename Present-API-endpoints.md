@@ -1,3 +1,11 @@
+## Discharge User
+- [http://127.0.0.1:8000/discharge/](http://127.0.0.1:8000/discharge/)
+
+### Methods available
+`GET,POST`
+
+### Required data
+- Just one field `{"person":pk }`
 
 ## POST groups data to the backend for allocation
 
