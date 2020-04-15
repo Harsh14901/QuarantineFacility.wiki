@@ -1,3 +1,4 @@
+
 ## Discharge User
 - [http://127.0.0.1:8000/discharge/](http://127.0.0.1:8000/discharge/)
 
@@ -107,3 +108,12 @@ Fields : &emsp;location,  name, capacity_ub, capacity_lb, occupancy_ub, occupanc
 - [http://127.0.0.1:8000/checkup-records/<pk\>](http://127.0.0.1:8000/checkup-records/)
 	Note: **pk** is the primary key of the *record* and not *person*.
 	The checkup records of a person are included in the JSON object of the person
+
+## Analytics
+- [/analytics/avg_discharge_time](http://127.0.0.1:8000/analytics/avg_discharge_time) 
+- [/analytics/new_cases/](http://127.0.0.1:8000/analytics/new_cases/)  
+- [/analytics/total_cases/](http://127.0.0.1:8000/analytics/total_cases/)
+- [/analytics/discharge_count/](http://127.0.0.1:8000/analytics/discharge_count/)  { on a per day basis }
+- [/analytics/total_discharges/](http://127.0.0.1:8000/analytics/total_discharges/)  
+- [/analytics/cases_vs_age/](http://127.0.0.1:8000/analytics/cases_vs_age/)
+- [/analytics/cases_vs_gender/](http://127.0.0.1:8000/analytics/cases_vs_gender/)
