@@ -119,3 +119,10 @@ Fields : &emsp;location,  name, capacity_ub, capacity_lb, occupancy_ub, occupanc
 - [/analytics/cases_vs_age/](http://127.0.0.1:8000/analytics/cases_vs_age/)
 - [/analytics/cases_vs_gender/](http://127.0.0.1:8000/analytics/cases_vs_gender/)
 - [/analytics/ward_distribution](http://127.0.0.1:8000/analytics/ward_distribution/)
+
+## GEOAPI
+### Get list of facilities ordered on basis of distance from coordinates given
+URL -   [/get_nearest_facilities/](http://127.0.0.1:8000/get_nearest_facilities)\
+method : GET\
+Fields : &emsp;latitude,longitude\
+Response : (JSON) list of key value pairs in the form -- {facility_id} : {distance_from_coordinate}
