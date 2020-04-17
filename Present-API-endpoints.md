@@ -1,4 +1,7 @@
 
+## City
+- [http://127.0.0.1:8000/cities/](http://127.0.0.1:8000/cities/)
+
 ## Discharge User
 - [http://127.0.0.1:8000/discharge/](http://127.0.0.1:8000/discharge/)
 
