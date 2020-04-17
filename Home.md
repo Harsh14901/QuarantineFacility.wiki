@@ -10,4 +10,12 @@ Admin passwords
 - Accept: application/json
 - Authorization: Token <string>
 ```
+
+Presently one user has email address:
+```
+username=kali
+password=pass@123
+email=harsh.ag14901@gmail.com
+```
+
 For login endpoints see [https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html](https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html)
