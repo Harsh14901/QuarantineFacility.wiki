@@ -8,8 +8,6 @@ Admin passwords
 
 ```
 - Accept: application/json
-- Authorization: Basic <user:pass>(in base64 encoding)
+- Authorization: Token <string>
 ```
-
-**Note:** The string "user:pass" is encoded to base64.
-Presently `admin:admin1234` to base64 gives `YWRtaW46YWRtaW4xMjM0`
+For login endpoints see [https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html](https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html)
