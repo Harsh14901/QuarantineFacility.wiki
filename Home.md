@@ -11,11 +11,12 @@ Admin passwords
 - Authorization: Token <string>
 ```
 
-Presently one user has email address:
+Following users are enrolled
 ```
-username=kali
-password=pass@123
-email=harsh.ag14901@gmail.com
+**DJANGO-ADMIN:**admin:admin1234
+**CITY ADMIN** user{i}:password@123 ,i = {1,2}
+**FACILITY ADMIN** fac_admin{i}:password@123 ,i={1..5}
 ```
+The email-address of each user is `{username}@gmail.com` and is verified, hence authorization tokens can be granted.
 
 For login endpoints see [https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html](https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html)
