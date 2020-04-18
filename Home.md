@@ -8,7 +8,9 @@ Admin passwords
 
 ```
 - Accept: application/json
-- Authorization: Token <string>
+- Authorization: JWT <string>
+OR
+- Cookie: <cookie>
 ```
 
 Following users are enrolled
