@@ -15,3 +15,6 @@ OR
 
 
 For login endpoints see [https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html](https://django-rest-auth.readthedocs.io/en/latest/api_endpoints.html)
+
+Proper Documentation - 
+https://onedrive.live.com/view.aspx?resid=4151C52757EF6C26!394&ithint=file%2cdocx&authkey=!AJdDZ3P3U-HPkCA
